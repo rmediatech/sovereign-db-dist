@@ -4,8 +4,10 @@
 > *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
 
 [![Release](https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-db-dist/releases/tag/v0.2.0)
+[![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
+[![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
-[![TDD Tests](https://img.shields.io/badge/TDD%20Tests-16%2F16%20Passed%20(100%25)-brightgreen.svg)](#)
+[![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-16%2F16%20Passed%20(100%25)-brightgreen.svg)](#)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg)](#)
 [![Arch](https://img.shields.io/badge/Arch-x86__64%20%7C%20aarch64-blueviolet.svg)](#)
 [![Provenance](https://img.shields.io/badge/Provenance-GPG%20Signed%20(SOVEREIGN--SIGN--01)-blueviolet.svg)](SOVEREIGN_RELEASE_KEY.asc)
@@ -74,6 +76,47 @@ sovereign-db checkpoint --truncate
 
 # Inspect replication status and HLC vector clocks
 sovereign-db replication status
+```
+
+---
+
+## 🏛️ Mythological Lineage: Djed (جد) & The Unyielding Pillar of Osiris
+
+* **The Nilotic Foundation Pillar**: In ancient Nilotic civilization, the **Djed** pillar represented the immutable backbone and eternal stability of Osiris. It symbolized endurance, continuous structural integrity, and the sacred promise that whatever is built upon this foundation will never collapse or sink.
+* **Sovereign Architectural Role**: In our software fleet, **`sovereign-db`** serves as the rock-solid persistence spine. Operating directly on encrypted NVMe SSDs with zero-cloud autonomy, it eliminates cloud SaaS lock-in, ensures atomic SQLite WAL consistency, and executes microsecond queries with zero external dependencies.
+
+---
+
+## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+
+Every compiled `sovereign-db` binary embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When sibling daemons (`vigil`, `optic`, `phylax`, `propylea`, `vox`, `conduit`) access the database over local UDS or private mesh channels:
+
+* **Authenticated Sibling Concurrency**: Sibling processes execute a constant-time HMAC-SHA256 handshake ($\le 60$s anti-replay window) unlocking unthrottled concurrent read connections and atomic transaction isolation.
+* **Fleet Governance**: Governed locally and across nodes via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI for instant node authorization, quarantine, or revocation.
+
+---
+
+## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
+
+> *"A crucible is where raw metal enters the white-hot furnace to burn away every single impurity until only pure, unbreakable gold remains."*
+
+We permanently reject superficial mocks. `sovereign-db` is tempered across a **Tri-Dimensional Reality Crucible**:
+
+1. **Dimension 1: The Golden Path & High-Throughput NVMe Conformance**:
+   - Microsecond query evaluation with 256MB direct memory mapping (`PRAGMA mmap_size = 256MB`) directly on NVMe storage.
+   - Smooth, non-blocking concurrent reads with zero lock contention.
+2. **Dimension 2: The Adversarial Red Crucible (Anti-Double-Spend & Corruption Defense)**:
+   - Evaluated against live weaponized concurrency races: atomic conditional updates (`UPDATE ... WHERE balance >= :cost`) mathematically preventing double-spending.
+   - Hostile SQL injection payloads are strictly neutralized by compiled parameterized prepared statements.
+3. **Dimension 3: Ambient Environmental Chaos & Storage Physics**:
+   - Resilient against dirty power loss and SIGKILL aborts via SQLite WAL atomic commits and automatic checkpoint recovery with zero data loss.
+
+```bash
+# Verify cryptographic provenance canary via Aletheia
+$ aletheia scan /path/to/sovereign-db
+
+# Verify detached OpenPGP signature
+$ gpg --verify sovereign-db.asc sovereign-db
 ```
 
 ---

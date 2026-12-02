@@ -3,7 +3,7 @@
 > **High-Speed Bare-Metal NVMe SQLite WAL Engine, Hybrid Logical Clocks & Merkle-DAG Replication**  
 > *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
 
-[![Release](https://img.shields.io/badge/Release-v0.2.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-db-dist/releases/tag/v0.2.0)
+[![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-db-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
@@ -39,7 +39,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `e1eb83072fb7b3f813d4d67535e17f4d38190ef5540a17a7317150dbf27ec637` | [Download (8.8 MB)](https://rmediatech.com/bin/sovereign-db) |
+| **Linux (Static Musl)** | `x86_64` | `034e455170f976113a77e2f6b983997af2f3c8c32519efaa132487abe3a0be25` | [Download (8.8 MB)](https://rmediatech.com/bin/sovereign-db) |
 
 ### 1-Click Stream Download & Installation
 ```bash

@@ -108,7 +108,7 @@ We permanently reject superficial mocks. `sovereign-db` is tempered across a **T
 
 ```bash
 # Verify cryptographic release provenance
-$ aletheia scan /path/to/sovereign-db
+$ gpg --verify SHA256SUMS.asc SHA256SUMS && sha256sum -c SHA256SUMS --ignore-missing
 
 # Verify detached OpenPGP signature
 $ gpg --verify sovereign-db.asc sovereign-db

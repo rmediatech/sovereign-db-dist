@@ -5,7 +5,6 @@
 
 [![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-db-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
-[![Standard: SOVEREIGN-SIBLING-01](https://img.shields.io/badge/standard-SOVEREIGN--SIBLING--01-green.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-16%2F16%20Passed%20(100%25)-brightgreen.svg)](#)
 [![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg)](#)
@@ -87,13 +86,9 @@ sovereign-db replication status
 
 ---
 
-## 🤝 Universal Sovereign Sibling Bloodline (`SOVEREIGN-SIBLING-01`)
+## 🔐 Tamper-Evident Provenance & Authenticated Ingress
 
-Every compiled `sovereign-db` binary embeds the immutable Sovereign Lineage Watermark (`4E428019A109578B`) and canary token preimage. When sibling daemons (`vigil`, `optic`, `phylax`, `propylea`, `vox`, `conduit`) access the database over local UDS or private mesh channels:
-
-* **Authenticated Sibling Concurrency**: Sibling processes execute a constant-time HMAC-SHA256 handshake ($\le 60$s anti-replay window) unlocking unthrottled concurrent read connections and atomic transaction isolation.
-* **Fleet Governance**: Governed locally and across nodes via [`sovereign-sibling`](../sovereign-sibling) and the `sibling` CLI for instant node authorization, quarantine, or revocation.
-
+Every release binary is built deterministically with embedded cryptographic build provenance and dual-signed (`SHA256SUMS` + OpenPGP) so operators can verify binary authenticity before execution. Service-to-service endpoints support constant-time HMAC-authenticated ingress with anti-replay protection.
 ---
 
 ## 🧪 The Tri-Dimensional Reality Crucible (`SOVEREIGN-REALITY-3D-01`)
@@ -112,7 +107,7 @@ We permanently reject superficial mocks. `sovereign-db` is tempered across a **T
    - Resilient against dirty power loss and SIGKILL aborts via SQLite WAL atomic commits and automatic checkpoint recovery with zero data loss.
 
 ```bash
-# Verify cryptographic provenance canary via Aletheia
+# Verify cryptographic release provenance
 $ aletheia scan /path/to/sovereign-db
 
 # Verify detached OpenPGP signature

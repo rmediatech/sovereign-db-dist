@@ -10,7 +10,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added & Re-Architected (`SOVEREIGN-CHANGELOG-E2E-01`)
 - **Unified `sovereign-telemetry` SST Integration**:
   - Wired unified `sovereign-telemetry` SST engine into `sovereign-db` WAL replication and telemetry pipelines.
-  - Published static Musl `x86_64` binary dual-signed under `4E428019A109578B`.
+  - Published static Linux `x86_64` binary dual-signed under `4E428019A109578B`.
 
 ## [0.2.0] - 2026-11-06
 

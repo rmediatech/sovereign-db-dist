@@ -1,13 +1,13 @@
 # 🏛️ SovereignDB (`sovereign-db-dist`) — Official Distribution & Verification Hub
 
 > **High-Speed Bare-Metal NVMe SQLite WAL Engine, Hybrid Logical Clocks & Merkle-DAG Replication**  
-> *Zero cloud dependencies • Pure safe Rust • Musl static standalone binary • 100% Adversarial TDD Tested*
+> *Zero cloud dependencies • Memory-safe native engine • Static standalone native binary • 100% Adversarial TDD Tested*
 
 [![Release](https://img.shields.io/badge/Release-v0.3.0-brightgreen.svg)](https://github.com/rmediatech/sovereign-db-dist/releases/tag/v0.3.0)
 [![Sovereign Lineage: 4E428019A109578B](https://img.shields.io/badge/lineage-4E428019A109578B-00e5ff.svg)](https://rmediatech.com)
 [![Downloads](https://img.shields.io/badge/Downloads-rmediatech.com%2Fdownloads-blue.svg)](https://rmediatech.com/downloads)
 [![Reality Crucible](https://img.shields.io/badge/Reality%20Crucible-16%2F16%20Passed%20(100%25)-brightgreen.svg)](#)
-[![Platform](https://img.shields.io/badge/Platform-Linux%20(Musl%20Static)-blue.svg)](#)
+[![Platform](https://img.shields.io/badge/Platform-Linux%20(Static%20x86_64)-blue.svg)](#)
 [![Arch](https://img.shields.io/badge/Arch-x86__64%20%7C%20aarch64-blueviolet.svg)](#)
 [![Provenance](https://img.shields.io/badge/Provenance-GPG%20Signed%20(SOVEREIGN--SIGN--01)-blueviolet.svg)](SOVEREIGN_RELEASE_KEY.asc)
 [![Security Standard](https://img.shields.io/badge/security-AGY--RULE--SOVEREIGN-green.svg)](https://rmediatech.com)
@@ -21,14 +21,14 @@
 
 ## 🏛️ Overview
 
-**SovereignDB** is an enterprise-grade, zero-cloud bare-metal persistence and replication engine engineered in 100% safe Rust. Designed to liberate developers from managed cloud database feudalism (Supabase, AWS RDS, Neon) and egress tolls, SovereignDB operates directly on dedicated NVMe storage with microsecond query evaluation and mathematical anti-double-spend guarantees.
+**SovereignDB** is an enterprise-grade, zero-cloud bare-metal persistence and replication engine engineered as a 100% memory-safe native system. Designed to liberate developers from managed cloud database feudalism (Supabase, AWS RDS, Neon) and egress tolls, SovereignDB operates directly on dedicated NVMe storage with microsecond query evaluation and mathematical anti-double-spend guarantees.
 
 ### Core Capabilities
 * **$0/Month Zero-SaaS Bare-Metal Engine**: Operates directly on local NVMe SSDs with 256MB direct memory mapping (`PRAGMA mmap_size = 256MB`), eliminating remote network hops and subscription taxes.
 * **Mathematical Anti-Double-Spend Concurrency**: Enforces atomic conditional updates (`UPDATE ... WHERE balance >= :cost`), eliminating race condition double-spending under concurrent multi-node workloads.
 * **Hybrid Logical Clocks (HLC) & Merkle-DAG Replication**: Combines monotonic physical time with Lamport logical counters and Merkle-DAG WAL delta streaming for convergent multi-node replica synchronization.
 * **Cryptographic Merkle Provenance**: State transitions emit structured 5W1H micro-provenance records anchored directly to cryptographic hash chains via `sovereign-ledger`.
-* **Single Standalone Static Binary**: Statically linked against Musl libc, self-contained, with $<20\text{MB}$ memory footprint.
+* **Single Standalone Static Binary**: Statically linked against static libc, self-contained, with $<20\text{MB}$ memory footprint.
 
 ---
 
@@ -38,7 +38,7 @@ Verified standalone binaries are distributed directly through the **[RMediaTech 
 
 | Platform | Architecture | Checksum (SHA-256) | Vault Download |
 | :--- | :--- | :--- | :--- |
-| **Linux (Static Musl)** | `x86_64` | `034e455170f976113a77e2f6b983997af2f3c8c32519efaa132487abe3a0be25` | [Download (8.8 MB)](https://rmediatech.com/bin/sovereign-db) |
+| **Linux (Static x86_64)** | `x86_64` | `034e455170f976113a77e2f6b983997af2f3c8c32519efaa132487abe3a0be25` | [Download (8.8 MB)](https://rmediatech.com/bin/sovereign-db) |
 
 ### 1-Click Stream Download & Installation
 ```bash
